@@ -197,5 +197,5 @@ All reused content is extended into a larger integrated system.
 
 ## **Schedule Page**
 
-Link: *(Add GitHub Projects link here)*
+Link: [SmartRover Distributed Control System](https://github.com/users/its-me-piyush/projects/4)
 
