@@ -1,6 +1,6 @@
 ## **Overview**
 
-This project implements a **modular 4WD smart robotic rover** built on a **Raspberry Pi 4 Model B running a custom** Yocto Project image, combined with a **real-time control node based on an** ESP32.
+This project implements a **modular 4WD smart robotic rover** built on a **Raspberry Pi 4 Model B running a custom Yocto Project image, combined with a real-time control node based on an ESP32**.
 
 The system follows a **distributed embedded architecture**:
 
@@ -14,6 +14,17 @@ The nodes communicate over a **SocketCAN-based CAN bus**, enabling modular, scal
 
 > The ESP32 controller ensures deterministic real-time behavior independent of Linux scheduling, while the Raspberry Pi performs high-level decision-making.
 
+---
+
+## 🔧 **System Design Objectives**
+
+The system is designed with the following engineering goals:
+
+* Modular hardware design using a **custom controller HAT**
+* Reliable inter-node communication using **CAN bus**
+* Separation of **real-time and non-real-time responsibilities**
+* Robust operation with **fault handling and safety mechanisms**
+* Scalable architecture supporting future sensor and actuator expansion
 
 ---
 
@@ -23,12 +34,13 @@ The nodes communicate over a **SocketCAN-based CAN bus**, enabling modular, scal
 * ESP32 acts as the **real-time controller**
 * CAN bus connects both nodes
 * Motors and sensors are controlled by the ESP32
+* The system enforces **clear separation between Linux-based processing and real-time control execution**
 
 ---
 
 ## **Target Build System**
 
- **Yocto**
+**Yocto Project**
 
 ---
 
@@ -81,10 +93,10 @@ Optional future expansion:
 Designed in this project to:
 
 * Interface Raspberry Pi with CAN bus
-* Connect ESP32 controller node
+* Integrate ESP32 control node
 * Provide structured motor and sensor connections
 * Include level shifting and protection circuitry
-* Enable modular expansion
+* Support **PCB-based implementation for reliable hardware integration**
 
 ---
 
@@ -126,9 +138,10 @@ Additionally:
 
 * CAN-based distributed embedded architecture
 * Real-time control using microcontroller (ESP32)
-* Custom controller HAT design
+* Custom controller HAT design and PCB implementation
 * Autonomous robotic navigation
 * Vision-based interaction using LLM
+* Fault-tolerant system design (watchdog, safe states, communication validation)
 
 ---
 
@@ -171,7 +184,7 @@ All reused content is extended into a larger integrated system.
   Camera + LLM integration
 
 * **esp32-firmware**
-  Motor control, CAN handling, and safety logic
+  Motor control, CAN handling, safety logic, and watchdog implementation
 
 ---
 
@@ -192,6 +205,7 @@ All reused content is extended into a larger integrated system.
 * ESP32 firmware (motor + sensor control)
 * CAN architecture implementation
 * Hardware integration
+* Safety and robustness mechanisms
 
 ---
 
