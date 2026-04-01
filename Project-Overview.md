@@ -38,7 +38,7 @@ The system is designed with the following engineering goals:
 
 ---
 
-### **Bloclk Diagram**
+### **Block Diagram**
 ![Smart Rover Block Diagram](https://github.com/cu-ecen-aeld/final-project-its-me-piyush/blob/main/diagrams/smart%20rover%20block%20diagram.png)
 
 ## **Target Build System**
