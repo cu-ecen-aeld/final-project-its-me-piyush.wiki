@@ -182,7 +182,7 @@ The video demonstrates:
 
 ---
 
-## 📚 Lessons Learned
+## Lessons Learned
 
 ### 1. Power Design is Critical
 
