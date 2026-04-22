@@ -230,7 +230,7 @@ Combining both gives the best system design.
 
 ---
 
-## 🚀 Final Outcome
+## Final Outcome
 
 * Fully working rover system with:
 
@@ -243,5 +243,5 @@ This project demonstrates a **complete embedded Linux + firmware + hardware syst
 
 ---
 
-**GitHub Repo:** *(Add your repo link)*
+**GitHub Repo:** https://github.com/cu-ecen-aeld/final-project-its-me-piyush
 **Video Demo:** *(Add your video link)*
