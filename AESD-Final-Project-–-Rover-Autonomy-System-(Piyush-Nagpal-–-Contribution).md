@@ -21,7 +21,7 @@ The system supports:
 
 ## Video Outline
 
-**(Replace with your final video link)**
+**(video link upcomming)**
 
 The video demonstrates:
 
