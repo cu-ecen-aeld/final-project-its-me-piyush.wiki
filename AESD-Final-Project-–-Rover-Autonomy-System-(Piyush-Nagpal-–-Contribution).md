@@ -243,4 +243,4 @@ This project demonstrates a **complete embedded Linux + firmware + hardware syst
 
 ---
 
-[**GitHub Repo**](https://github.com/cu-ecen-aeld/final-project-its-me-piyush) **Video Demo:** *Link upcomming*
+[**GitHub Repo**](https://github.com/cu-ecen-aeld/final-project-its-me-piyush) [**Video Demo:**](https://drive.google.com/file/d/1tp76XZ6F0ZNl7MmNR5cjqCO6rP6Er2T1/view?usp=sharing)
