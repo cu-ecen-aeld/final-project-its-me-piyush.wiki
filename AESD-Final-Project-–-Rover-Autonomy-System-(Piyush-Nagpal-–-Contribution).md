@@ -21,7 +21,7 @@ The system supports:
 
 ## Video Outline
 
-**(video link upcomming)**
+[**Video Link**](https://drive.google.com/file/d/1tp76XZ6F0ZNl7MmNR5cjqCO6rP6Er2T1/view?usp=sharing)
 
 The video demonstrates:
 
